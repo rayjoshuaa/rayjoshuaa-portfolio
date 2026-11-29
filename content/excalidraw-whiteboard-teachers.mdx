@@ -1,0 +1,63 @@
+---
+title: "136,471 Stars and Still Free: The Hand-Drawn Whiteboard Every Teacher Needs"
+publishedAt: "2026-11-29"
+summary: "Excalidraw is a free, open-source virtual whiteboard with more than 136,000 GitHub stars, and it does the one job teachers actually need: quick, clear diagrams that look hand-drawn. No account, no subscription, no install — open excalidraw.com, sketch a flowchart or mind map, and export it as a picture for your lesson. Here is what it does, how I use it in my Bangkok classroom, and the one catch to know before you trust it with your best diagrams."
+tags: ["teaching", "computer-science", "web-development"]
+image: "/assets/blog/excalidraw-whiteboard-teachers.jpg"
+---
+
+**A free whiteboard with 136,471 GitHub stars does the one job teachers actually need, and it asks for nothing in return: no account, no subscription, no install.** Excalidraw is an open-source virtual whiteboard that makes diagrams look hand-drawn, and I now reach for it whenever a lesson needs a picture instead of a paragraph.
+
+That is the number I checked this morning on the project's real repository, [github.com/excalidraw/excalidraw](https://github.com/excalidraw/excalidraw). **136,471 stars, 16,350 forks, and 4,173 commits** since the project started in January 2020, all under the MIT license, which means anyone can use it, for free, forever. The hosted version at excalidraw.com is free to open in any browser.
+
+## What the source says
+
+Excalidraw's own README describes it plainly: "An open source virtual whiteboard with a hand-drawn style, collaborative and end-to-end encrypted." The editor gives you an **infinite canvas** you can zoom and pan across, with a minimap so you never lose your place. Every shape, arrow, and line looks sketched by hand, and the toolset covers what a lesson needs: shapes, arrows, free-draw, text, sticky notes, frames, a laser pointer, and an eraser.
+
+Three features matter most for teachers. First, **arrows that follow your shapes**: bind an arrow to a box and it stays attached when you move the box. Second, **flowcharts from the keyboard**: press Ctrl or Cmd plus an arrow key and the next node appears, so you can build a whole process diagram without touching the mouse. Third, **export to PNG, SVG, or clipboard**, or save the whole drawing as an `.excalidraw` file you can reopen later.
+
+It also handles two tricks that save real time: paste a **Mermaid definition** and it turns into shapes you can keep editing, and paste **spreadsheet data** and it draws a bar, line, or radar chart for you.
+
+The hosted app at excalidraw.com adds the classroom-friendly parts: it works **offline** as a progressive web app, it supports **real-time collaboration** so students can draw together in the same scene, it is **end-to-end encrypted** so the server cannot read what you draw, and it **autosaves to the browser**. You can also export a **shareable read-only link** and send it to a class.
+
+The project is still moving. Its latest release, **version 0.18.0 from March 11, 2025**, added a command palette, multiplayer undo and redo, elbow arrows, flowcharts, scene search, image cropping, and element linking. The editor is embedded by names you will recognize, including Obsidian, Notion, Replit, Google Cloud, and Meta.
+
+## Why it matters: most whiteboards charge you for the simple part
+
+Here is what most people get wrong about digital whiteboards. They assume a good one has to come with a school subscription, an admin login, and a training session. The tools schools usually buy are built for corporate meetings, and the free tier locks the useful parts behind a paywall.
+
+Excalidraw flips that. The simple part, drawing a clear diagram, is the whole product, and it is free. There is no account to create and nothing to install, so a teacher can open it on a classroom computer, a borrowed laptop, or a student's phone and start drawing in seconds.
+
+The hand-drawn look matters too. A perfect, corporate-looking diagram tells students the answer is finished and closed. A sketchy, hand-drawn flowchart looks like thinking in progress, which is exactly what it is, and students are more willing to fix a diagram that looks like a draft than one that looks like a poster. And because it is open source under the MIT license, the tool cannot be taken away by a pricing change: the code is public, and your saved `.excalidraw` files still open.
+
+## In my classroom
+
+I teach ICT and robotics in Bangkok, and my Year 7 and 8 students meet flowcharts before they meet real code. A flowchart is the moment an algorithm stops being abstract, because a student can point at a diamond and say "this is where the program decides." I used to draw those on the physical whiteboard, which meant the diagram vanished the moment I wiped it.
+
+Now I sketch the flowchart in Excalidraw before the lesson. The boxes connect with arrows that stay attached, so when a student suggests a better order, I drag one box and the whole diagram rearranges itself instead of falling apart. I export it as a PNG for the lesson plan, and I save the `.excalidraw` file so next year's class starts from the same diagram.
+
+Here is a concrete example. Last term my Year 8 class built a simple traffic-light program on the micro:bit. Before anyone touched a board, we mapped the logic together: a start box, a decision diamond for "is the button pressed?", and three branches for red, amber, and green. We built the diagram live, one student at a time suggesting the next box. When a student spotted that we had forgotten the "wait" step, we added it in seconds. That missing box was the whole lesson: programs fail when you skip a step, and a diagram makes the missing step visible.
+
+## Steal this: five steps to your first classroom diagram
+
+You can do this in one break, and step one takes thirty seconds:
+
+1. **Open excalidraw.com and start drawing.** No account, no install. Pick the rectangle tool, draw a box, double-click it, and type your first step. That is your whole setup.
+2. **Build a flowchart with the keyboard.** Draw one box, then hold Ctrl or Cmd and press an arrow key to add the next node in that direction. Use diamonds for decisions and rectangles for steps, and let the arrows bind themselves to the shapes.
+3. **Use frames to plan a whole lesson.** A frame is a named area on the canvas. Put one frame per activity, or one per group, and you have a lesson plan and a whiteboard in the same file.
+4. **Export before you close the tab.** Export as PNG for your slides or lesson plan, and save the `.excalidraw` file alongside it so you can edit the diagram next term. The browser autosaves, but an exported file is the copy you actually own.
+5. **Share a read-only link for revision.** Export a link and post it in your class channel. Students can open the diagram, zoom in, and study it without needing an account or changing anything.
+
+## The honest caveat
+
+I verified every fact in this post against Excalidraw's own GitHub repository and README, read today. But there is one catch worth knowing: the free version is **local-first**, which means your drawings live in your browser unless you export them. If you clear your browser data, or switch to a computer you have never used, your unsaved scenes are gone. Export the `.excalidraw` file every time it matters.
+
+The paid tier, Excalidraw+, exists for people who want cloud saving, team workspaces, comments, and presentations, with a 14-day free trial. The free editor stays fully free, but the cloud conveniences are not part of the free deal. And while collaboration is end-to-end encrypted, a share link is still a link: only share a live session with the class you mean to share it with, and use read-only links when students only need to look.
+
+Is there a diagram you explain on the whiteboard every single term, and could it live in a file instead?
+
+---
+
+**Sources:** Excalidraw, *excalidraw/excalidraw* on GitHub — [github.com/excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/), verified November 29, 2026: 136,471 stars, 16,350 forks, 4,173 commits, MIT license, created January 2, 2020. Latest release 0.18.0, March 11, 2025 — [github.com/excalidraw/excalidraw/releases](https://github.com/excalidraw/excalidraw/releases). Hosted app: [excalidraw.com](https://excalidraw.com).
+
+*Title image: original clay artwork created for this blog.*
