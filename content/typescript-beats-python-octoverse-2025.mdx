@@ -1,0 +1,71 @@
+---
+title: "TypeScript Just Passed Python as GitHub's #1 Language — and AI Did It"
+publishedAt: "2026-12-03"
+summary: "In August 2025 TypeScript overtook Python and JavaScript to become the most used language on GitHub, with 2,636,006 monthly contributors — up 66.6% in a year. The reason is not that Python got worse. It is that AI coding assistants work better with typed code, and that changes what we should teach first."
+tags: ["computer-science", "teaching", "ai"]
+image: "/assets/blog/typescript-beats-python-octoverse-2025.jpg"
+---
+
+**TypeScript just did something no language has done in over a decade: it knocked Python off the top of GitHub.** In August 2025, TypeScript overtook both Python and JavaScript to become the most used language on GitHub, with **2,636,006 monthly contributors** — up **66.6%** in a single year. GitHub calls it the most significant language shift in more than a decade.
+
+And the reason is not that developers fell out of love with Python. It is AI: coding assistants write better code in a typed language, and that changes what we should teach in our classrooms.
+
+## What GitHub's Octoverse report actually says
+
+The source is GitHub's own Octoverse 2025 report, which I read today. It covers September 2024 to August 2025: **more than 180 million developers** now build on GitHub, with **over 36 million** joining in the past year — more than one new developer every second. Developers pushed nearly **1 billion commits** in 2025.
+
+Inside that surge, the language ranking flipped. TypeScript finished August 2025 at number one, adding **1.05 million contributors in a year** and passing Python by only about 42,000 contributors. JavaScript is still huge, but its growth has slowed as developers move toward typed JavaScript.
+
+GitHub is blunt about why. Typed languages make agent-assisted coding more reliable in production: type systems reduce ambiguity and catch AI-generated errors before they ship. A 2025 academic study cited in the report found that **94% of LLM-generated compilation errors were type-check failures** — exactly the kind of mistake a type system catches. Nearly every major frontend framework now scaffolds with TypeScript by default.
+
+Here is the part most headlines miss: Python did not lose. It still dominates AI and data science, powering nearly half of all new AI repositories on GitHub — **582,196 of them, up 50.7% year on year** — while Jupyter Notebook remains the go-to place for AI experiments, with 402,643 repositories. The two languages are splitting the work: Python builds the AI, TypeScript builds the apps around it.
+
+One more number: **80% of new developers on GitHub now use Copilot within their first week.** AI assistance is no longer something students grow into. It is the default from day one.
+
+## Why it matters: the skill that changed is precision
+
+Most people read a ranking like this as a popularity contest. It is not. It is a signal about what the industry now rewards, and the reward has shifted from writing code fast to writing code an AI can check.
+
+Think about how a student writes Python today: a loose instruction, the AI fills in the rest, and the code runs — or it does not, and the error message is a mystery. In TypeScript, the student must say what type each value is: this is a number, that is a string, this function returns a list. That extra precision is exactly the information an AI assistant needs to catch its own mistakes before the code runs. The type system is a second pair of eyes, and in the age of AI-generated code, a second pair of eyes is worth more than speed.
+
+That is what most teachers get wrong about the AI era. We worry that AI will make coding skills obsolete, so we either ban the tools or let students lean on them completely. The Octoverse data points to a third path: the valuable skill is no longer typing syntax from memory. It is describing exactly what you mean, precisely enough that a machine can verify it. Types are one way to practise that precision; clear variable names and good prompts are the same muscle.
+
+India also overtook the United States as the largest contributor base to public and open source projects on GitHub, adding **5.2 million developers in one year**. The next generation of programmers is coming from everywhere, including classrooms like ours.
+
+## In my classroom
+
+I teach ICT, Computer Science and Robotics in Bangkok, and Python is still the first text language my students meet. That is not changing. Python is forgiving, readable, and it is the language of the AI tools my students will actually use.
+
+But this report changed what I do after the first Python unit. In my Year 8 class, students build a small class website in JavaScript. This term, a student's button worked on their laptop but broke on the classroom computer — a type error hiding in plain sight: a number where a string should have been. In JavaScript, that bug hides until the code runs. In TypeScript, the editor flags it the moment you type it. So next term, that project gets a fifteen-minute TypeScript experiment: same code, types added, watch the editor catch the bug before the browser does.
+
+With my Year 9 Python students, I am doing something smaller and cheaper: Python type hints. A function that says `def total(scores: list[int]) -> int:` is still Python, but it forces the same habit TypeScript forces — say what you mean, precisely, before the machine runs it. When a student later asks an AI assistant to write a function, the students who already think in types write better prompts and spot worse answers. The type hint is the training ground.
+
+The point is not to switch languages. It is to teach the habit the winning language rewards: be precise enough that your work can be checked.
+
+## Steal this: 5 ways to teach the TypeScript lesson without switching languages
+
+**1. Keep Python first, and say why out loud.** Tell your students Python still powers nearly half of all new AI projects on GitHub. A first language should be readable and forgiving, and Python is both.
+
+**2. Add type hints to one Python unit.** Pick the unit where students already write functions — for me, that is the Year 9 data project — and add `: int`, `: str` and `-> int` to the definitions. One lesson teaches the precision habit in a language they already know.
+
+**3. Run the fifteen-minute TypeScript experiment.** Take a small finished JavaScript project — a quiz page, a score tracker — and rebuild one file in TypeScript. Let them watch the editor underline a type error before the code runs. The demo sells itself.
+
+**4. Make error messages a lesson, not a punishment.** When AI-generated code fails, do not just fix it. Ask the class: what type did the AI assume, and what type did we actually need? That one question turns a broken program into the most useful five minutes of the lesson.
+
+**5. Show them the chart.** Put the Octoverse language ranking on the board and ask why a language would jump 66.6% in one year. Students who can read a trend and ask what caused it are learning to read their own industry.
+
+Start with number two this week. It costs one lesson and it changes how your students think about every language they touch next.
+
+## The honest caveat
+
+Two things to keep straight. First, GitHub counts contributors, and that is only one way to measure a language. Other indices still rank JavaScript or Python higher, because they measure different things — searches, job adverts, lines of code. TypeScript is number one by GitHub's measure, not by every measure. Second, GitHub itself calls these observational signals, not proof that AI caused the shift. The timing lines up, but correlation is not causation. Treat the report as a strong hint about where the industry is heading, not as a verdict.
+
+Python is not dying and TypeScript is not magic. But when 2.6 million developers move in one direction in a single year, a teacher should at least ask why — and teach the habit behind the move.
+
+Your students will not be hired for the language they learned first. They will be hired for how precisely they can tell a machine what they mean. Which of your units teaches that?
+
+---
+
+**Sources:** GitHub, *Octoverse: A new developer joins GitHub every second as AI leads TypeScript to #1* — [blog.github.com/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/](https://blog.github.com/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/) (read December 3, 2026).
+
+*Title image: original clay artwork created for this blog.*
