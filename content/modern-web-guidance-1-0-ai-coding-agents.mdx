@@ -1,0 +1,73 @@
+---
+title: "AI Coding Agents Pass Only 60% of Web Checks — Chrome, Firefox and Edge Just Teamed Up to Fix That"
+publishedAt: "2026-12-07"
+summary: "Left alone, the best AI coding agents pass only about 60% of modern web checks — they write code the way the web worked in 2019. Modern Web Guidance 1.0, now a joint project from Chrome, Firefox and Edge, feeds your agent 200+ expert-written guides and lifts that pass rate to 80–90%. One command installs it."
+tags: ["web-development", "ai", "computer-science"]
+image: "/assets/blog/modern-web-guidance-1-0-ai-coding-agents.jpg"
+---
+
+**Left alone, the best AI coding agents pass only about 60% of modern web checks.** They can build you a working page in minutes — and then a web expert looks at the code and finds it slow, hard to use with a keyboard, and unsafe in ways a visitor would never see. On November 10, 2026, Google shipped the fix: Modern Web Guidance 1.0, a free skill pack that teaches your coding agent the modern web. And for the first time, Firefox and Edge are building it together with Chrome.
+
+If you build websites with an AI coding agent — your school site, a client site, a classroom tool — this is the one install that matters most this month. It takes one command, and it changes what your agent writes.
+
+## What the source says: 200+ guides, one install, three browsers
+
+Modern Web Guidance is a set of skills that embeds web platform expertise, best practices, and browser compatibility data directly into your coding agent. Chrome previewed it at Google I/O in May 2026. The stable 1.0 release, announced on the [Chrome for Developers blog](https://developer.chrome.com/blog/modern-web-guidance-v1) on November 10, 2026, adds four things: a new modernization workflow that scans your existing code for outdated patterns, an expanded guide database covering hundreds of verified gaps in what AI models know about the web, deeper human expert review of every guide, and full evaluation coverage with a public dashboard showing the measured improvement.
+
+The numbers are the story. Across nearly 1,000 evaluation runs on Chrome's public dashboard, frontier coding models passed **about 60%** of modern web checks on their own, and jumped to **around 80–90%** with Modern Web Guidance installed. The gaps are specific, not vague. On custom-styled drop-down menus, unguided models scored **44%** — they rebuilt the control out of `<div>` elements and JavaScript, dropped the label, broke keyboard navigation, and broke form submission — versus **92%** with the guidance. On animating a modal dialog, **five out of six** unguided runs failed to use modern CSS entry and exit animation, and **six out of six** ignored the user's reduced-motion preference entirely.
+
+Installing it is one command from your project folder:
+
+```
+npx modern-web-guidance@latest install
+```
+
+It also ships in the plugin marketplaces of Claude Code, Codex, Cursor, Antigravity, Copilot, WebStorm, Kimi Code, and Grok Build. The 1.0 release is also a cross-browser moment: Firefox and Edge have formally joined Chrome to maintain the project, so the guides are genuinely cross-browser instead of Chrome-only advice. Every guide carries Baseline browser-support data, so your agent can tailor its recommendations to the browsers your visitors actually use.
+
+The success stories in the announcement are from teams already using it. Pensionbazaar, a retirement planning platform in India, cut its page turnaround by **more than 90%** — from about four days to a few hours — and reduced UI bugs on new screens by **over 90%**. WeTV, Tencent's video streaming platform, now has an agent that automatically diagnoses and resolves **90% of failed performance checks**, cutting debugging time by **87%**, from four hours to 30 minutes. Note inc., a Japanese creator platform with over 90 million monthly users, raised its pass rate on modern web checks from **61% to 94%** across a 180-run evaluation on its production code. MetaMask runs it as a review bot on every pull request: in its first five weeks it reviewed roughly **480 pull requests**, commented on 64, and engineers fixed **43 findings** — mostly accessibility, HTML semantics, and form issues that linters do not catch — with a median time of **15 minutes** from comment to fix.
+
+## Why it matters: your agent learned the web from old code
+
+Here is the part most people get wrong about AI coding tools. They assume a model that can write code must know the *current* web. It does not. Models learn from huge archives of existing code, and ten years of legacy code far outweighs the last twelve months. So an unguided agent reaches for the patterns it has seen most often — the 2019 way of doing things — even when the browser now does the job natively, with less code, better performance, and accessibility built in.
+
+That is why the failures cluster where they do. A custom JavaScript drop-down instead of a native `<select>` that a screen reader already understands. A modal dialog animated with `setTimeout` hacks instead of the browser's own `<dialog>` element with `@starting-style`. A page that ignores `prefers-reduced-motion` and animates anyway for a user who asked it not to. None of these break the page. All of them make it worse for real people — and the person who built the page never finds out, because the page "works" on their screen.
+
+Speed is no longer the advantage either. Chrome's announcement makes this point bluntly: in a world where everyone is using coding agents, writing code fast is not a competitive advantage anymore. What separates a good site from a forgettable one is usability and quality of experience — whether it loads fast on a cheap phone, whether a parent using a keyboard can actually submit the form, whether it respects the settings a visitor has already chosen. Modern Web Guidance is the first widely available tool that makes your agent compete on those things instead of just on speed.
+
+There is a teaching angle here too. In version 1.0, the skill tells your agent to add a Modern Web Guidance section at the end of every response where it used a guide, listing which guides it applied, which APIs and fallbacks it used, and which rule drove the decision. Your agent stops using modern features silently and starts explaining its choices. Every prompt becomes a small lesson in how the web actually works now.
+
+## In my classroom: the modal I would have shipped wrong
+
+I build my own classroom tools and client websites with an AI coding agent, so this one hit close to home. Last term I asked my agent for a pop-up modal for a lesson page — a simple "click to see the answer" box for my Year 7 and 8 students. It built it with a `<div>`, a JavaScript click listener, and a hand-rolled focus trap that trapped focus in the wrong place half the time. It worked on my screen. A student navigating by keyboard would have been stuck.
+
+With Modern Web Guidance, the same prompt reaches for the native `<dialog>` element, opens it declaratively with an invoker command, animates it in pure CSS, and respects reduced-motion settings — and then tells me which guides it used, so I learn the pattern instead of just receiving the code. That is the difference between an agent that writes code for you and an agent that makes you a better developer while it works.
+
+The same logic applies to the school and small business websites I build for clients in Bangkok. A school site with a broken custom drop-down on the admissions form loses applications from parents on phones. A business site whose checkout form fails with a screen reader loses customers who will never email to complain. The guidance fixes exactly those invisible failures — the ones that cost you visitors without ever showing up as an error message.
+
+## Steal this: install it, then audit one old component
+
+**1. Install it in your current project.** Open a terminal in your project folder and run `npx modern-web-guidance@latest install`. If you installed the preview at Google I/O, run `npx modern-web-guidance@latest update` instead. That is the whole setup.
+
+**2. Run the modernization scan on your oldest code.** Version 1.0 adds a workflow that analyzes your existing HTML, CSS, JavaScript, and `package.json` to find opportunities to safely upgrade. Try `/modern-web-guidance Modernize the code in this directory` and let it show you the outdated workarounds hiding in your own project.
+
+**3. Audit one component before you change it.** Pick the component your agent built that you trust least — a FAQ accordion, a modal, a form — and ask your agent to audit it with Modern Web Guidance first, without editing anything. Ask what native HTML and CSS could replace the JavaScript, and whether collapsed content is still searchable with find-in-page.
+
+**4. Read the guidance section at the end of every reply.** When your agent explains which guides it used and why, do not skip that part. That is your free training in modern web features: invoker commands, `@starting-style`, `appearance: base-select`, `hidden="until-found"`.
+
+**5. Set your browser target once.** Add your browser support policy to your project's `AGENTS.md` or `CLAUDE.md` file, so the fallbacks your agent applies match the browsers your visitors actually use. The guides already carry the compatibility data — this just tells your agent which target to aim at.
+
+Do it this week, on a real project, not a demo. The install takes a minute. The audit of one old component will show you more about what your agent has been getting wrong than any blog post can.
+
+## The honest caveat
+
+Two limits worth knowing. First, the evaluation numbers come from Chrome's own test suite, and the success stories are self-reported by the companies involved — impressive, but they are the teams who chose to share results, not an independent benchmark of every project. Second, the modernization scanner in version 1.0 only checks a limited set of patterns it can identify with static analysis. Chrome says it chose a narrow scope for predictable results and plans to expand it, but right now it will not catch everything outdated in a big old codebase. Treat it as a strong starting point, not a complete audit.
+
+The web is not standing still, and neither are the models writing it. The question is whether your agent is learning the web as it is today, or as it was five years ago.
+
+Which component in your own project would you audit first — the modal, the form, or the accordion? Run the scan and tell me what it finds.
+
+---
+
+**Sources:** Chrome for Developers, "Modern Web Guidance 1.0: The web platform expertise your coding agent is missing" by Philip Walton, November 10, 2026 — [developer.chrome.com/blog/modern-web-guidance-v1](https://developer.chrome.com/blog/modern-web-guidance-v1) (read December 7, 2026: 200+ guides, Firefox and Edge joining, eval pass rates ~60% unguided vs 80–90% guided, success stories from Pensionbazaar, WeTV, note inc., and MetaMask). Chrome for Developers, "Beyond code generation: Using Modern Web Guidance for continuous developer learning" by Tara Agyemang, November 11, 2026 — [developer.chrome.com/blog/beyond-code-generation](https://developer.chrome.com/blog/beyond-code-generation) (read December 7, 2026: nearly 1,000 eval runs, custom select 44% vs 92%, dialog animation 5 of 6 unguided failures, 6 of 6 ignoring reduced-motion).
+
+*Title image: original clay artwork created for this blog.*
