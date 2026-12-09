@@ -18,12 +18,6 @@ export const CONTACT = {
         icon: Icons.github,
         navbar: true,
       },
-      LinkedIn: {
-        name: "LinkedIn",
-        url: "https://www.linkedin.com/in/rayjoshua432/",
-        icon: Icons.linkedin,
-        navbar: true,
-      },
       X: {
         name: "X",
         url: "https://x.com/ry_devs",
