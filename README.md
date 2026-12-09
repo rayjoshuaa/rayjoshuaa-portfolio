@@ -10,7 +10,7 @@ This site presents my teaching and development work in one place: ICT and roboti
 
 ## Blog
 
-The blog is written from real, researched resources. Since November 2026 it grows one article at a time: each educational post I publish on [LinkedIn](https://www.linkedin.com/in/rayjoshua432) is expanded afterwards into a full article here, with its source cited, a practical classroom takeaway, and a real (non-AI-generated) title photo from Pexels, credited in the article.
+The blog is written from real, researched resources. Since November 2026 it grows one article at a time: every post is researched from a real source, with the source cited, a practical classroom takeaway, and a custom clay-diorama title image.
 
 Blog posts live in `content/` as MDX files (frontmatter: `title`, `publishedAt`, `summary`, `tags`, `image`). Title photos live in `public/assets/blog/`.
 
