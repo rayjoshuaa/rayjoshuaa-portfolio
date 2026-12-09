@@ -152,8 +152,8 @@ export default async function Blog({
             </div>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
               I teach ICT and robotics, and build tools for classrooms. Every
-              article here starts as one of my LinkedIn posts — expanded, with
-              its source cited.
+              article here starts as one of my daily notes for teachers,
+              expanded, with its source cited.
             </p>
             <Link
               href="/services"
@@ -167,14 +167,6 @@ export default async function Blog({
               Share this article
             </h2>
             <div className="mt-4 flex flex-wrap gap-2">
-              <a
-                href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(`${DATA.url}/blog/${post.slug}`)}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors hover:bg-muted"
-              >
-                LinkedIn
-              </a>
               <a
                 href={`https://twitter.com/intent/tweet?url=${encodeURIComponent(`${DATA.url}/blog/${post.slug}`)}&text=${encodeURIComponent(post.metadata.title)}`}
                 target="_blank"
