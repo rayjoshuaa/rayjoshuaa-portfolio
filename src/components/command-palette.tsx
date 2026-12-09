@@ -15,7 +15,6 @@ import {
   MonitorIcon,
   MailIcon,
   GithubIcon,
-  LinkedinIcon,
   SearchIcon,
   CopyIcon,
   CheckIcon,
@@ -283,18 +282,6 @@ export function CommandPalette() {
           setOpen(false);
         },
         keywords: ["github", "profile", "code"],
-        group: "Social",
-      },
-      {
-        id: "linkedin",
-        label: "Open LinkedIn",
-        description: "Visit LinkedIn profile",
-        icon: <LinkedinIcon className="size-4" />,
-        action: () => {
-          window.open(CONTACT.social.LinkedIn.url, "_blank");
-          setOpen(false);
-        },
-        keywords: ["linkedin", "profile", "professional"],
         group: "Social",
       },
       {

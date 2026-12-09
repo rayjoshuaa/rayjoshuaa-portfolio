@@ -33,7 +33,6 @@ export function JsonLd() {
       },
       sameAs: [
         "https://github.com/rayjoshuaa",
-        "https://www.linkedin.com/in/rayjoshua432/",
         "https://x.com/ry_devs",
         "https://instagram.com/rayjoshua432",
         "https://www.facebook.com/rayjoshuaa/",
