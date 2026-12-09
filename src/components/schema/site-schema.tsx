@@ -16,7 +16,6 @@ export function SiteSchema() {
     description: DATA.description,
     sameAs: [
       DATA.contact.social.GitHub.url,
-      DATA.contact.social.LinkedIn.url,
       DATA.contact.social.X.url,
       DATA.contact.social.Instagram.url,
       DATA.contact.social.Facebook.url,

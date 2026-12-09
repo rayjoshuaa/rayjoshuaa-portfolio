@@ -21,7 +21,6 @@ export function WebsiteSchema() {
           },
           sameAs: [
             DATA.contact.social.GitHub.url,
-            DATA.contact.social.LinkedIn.url,
             DATA.contact.social.X.url,
           ],
           about: {
