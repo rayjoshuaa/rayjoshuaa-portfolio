@@ -1,0 +1,60 @@
+---
+title: "252 Security Fixes in 3 Days: The Chrome Security Update Your School Laptop Is Waiting On"
+publishedAt: "2026-12-21"
+summary: "Google patched 252 Chrome security flaws between December 15 and 17, 2026, including 23 rated critical. The fix only counts after a restart, so here is the two-minute check for school and office laptops."
+tags: ["web-development", "teaching"]
+image: "/assets/blog/chrome-252-security-fixes-3-days-restart.jpg"
+---
+
+**Google shipped 252 Chrome security fixes in three days, and 23 of them were rated critical.** If your Chrome security update downloaded quietly and is waiting for a restart, your laptop is still running the old, vulnerable version.
+
+That is the part most people miss. Chrome updates itself in the background, but the patch does not take effect until the browser relaunches. A laptop that stays open for weeks with 40 tabs can sit on a known hole the whole time.
+
+## What Google actually shipped
+
+On December 15, 2026, Google updated Chrome's Stable channel to version **159.0.8154.107/.108** for Windows and Mac and **159.0.8154.107** for Linux. That single update included **236 security fixes**. Counting the published list, **22 were rated critical**, the highest severity Google uses, with most of the rest rated high.
+
+Two days later, on December 17, Google shipped another update: **159.0.8154.112/.113** for Windows and Mac and **159.0.8154.112** for Linux, with **16 more security fixes**, including **1 critical** flaw in FileAPI, the part of Chrome that handles files a web page asks you to pick.
+
+Add them together and you get **252 fixes and 23 critical flaws in three days**. Google also keeps the technical bug details restricted until most users have updated, which is standard practice. It means the details become public later, and anyone who has not updated by then is an easy target.
+
+## Why this matters for schools and small businesses
+
+A browser is not just an app anymore. In my classroom in Bangkok, Chrome is where students open lesson pages, where I check the school email, and where report card files get uploaded. For a small business, the same browser holds the Facebook Page, the online banking tab, and the WordPress admin login.
+
+So a critical browser flaw is not an abstract IT problem. It sits in the one program that touches almost every account you own. The good news is that Google has not said these flaws are being used in attacks. The honest news is that a patch this big is a signal to update now, not next month.
+
+What most people get wrong is assuming "Chrome updates itself" means "I am protected." The download is automatic. The restart is on you.
+
+There is a second trap for shared computers. In many schools and small offices, one laptop serves five people, and nobody owns the update. Each person assumes someone else restarted it. The browser stays open through the whole term because closing it feels like losing work. That is exactly the machine an attacker would love: shared logins, saved passwords, and a patch sitting unapplied for weeks. Naming one person to check the shared machines every Monday costs nothing and closes that gap completely. It also takes less time than one password reset after something goes wrong.
+
+## In my classroom
+
+Here is my real habit as an ICT teacher. I do not trust the little colored dot on the Chrome menu to get noticed during a busy school day. Instead, I treat the browser like classroom equipment: check it on a schedule, the same way I check that the projector remote has batteries before a lesson.
+
+The version number is the proof. If About Google Chrome shows **159.0.8154.112 or higher**, you have both December updates. If it shows anything lower, including the December 15 build, you are missing the second patch. That one number settles the question in seconds, for my laptop, a colleague's laptop, or a client's office computer.
+
+## Steal this: the two-minute Chrome check
+
+Do this today on every computer you are responsible for:
+
+1. Open Chrome and go to the three-dot menu, then **Help**, then **About Google Chrome**. You can also type `chrome://settings/help` in the address bar.
+2. Let Chrome check and download. If it asks you to relaunch, click **Relaunch**. Your tabs come back.
+3. Confirm the version reads **159.0.8154.112** or higher. On Windows and Mac it may show **.113**.
+4. On Android, update Chrome in the Play Store, since the same fixes shipped there too.
+5. For a classroom or office, make it a Monday habit: one person checks the shared computers before the week starts.
+
+If you manage a school website or a client's site, add one line to your next update message: "Please restart Chrome this week." It is the cheapest security advice you will ever give.
+
+## The honest caveat
+
+Google's release notes list the component and severity of each bug, but not how each one could be triggered, and the company has not confirmed any attacks using these flaws. So this is prevention, not panic. The numbers are large partly because automated bug hunting now finds flaws faster than before. Still, 23 critical fixes in three days is not a patch to postpone.
+
+## Your turn
+
+When did you last actually restart Chrome instead of just closing the lid? Check your version number now and tell me what it shows. I am curious how many of us were behind without knowing it.
+
+## Sources
+
+- Google, Chrome Releases: [Stable Channel Update for Desktop, December 15, 2026](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) — Chrome 159.0.8154.107/.108 with 236 security fixes.
+- Google, Chrome Releases: [Stable Channel Update for Desktop, December 17, 2026](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html) — Chrome 159.0.8154.112/.113 with 16 security fixes, including the critical FileAPI flaw CVE-2026-155242.
