@@ -1,0 +1,60 @@
+---
+title: "PHP 8.2 Security Fixes End December 31 — Check Your WordPress Site Before the New Year"
+publishedAt: "2026-12-23"
+summary: "PHP 8.2 stops getting security fixes on December 31, 2026, according to the PHP project's own supported versions table, and WordPress.org already recommends PHP 8.3 or greater. Your site will not switch off on January 1, but every new hole found after that date stays open on 8.2. Here is the 20-minute check I run on school and small business sites: find your PHP version in Site Health, back up, update plugins and theme, switch PHP on staging or at a quiet hour, then test the pages parents and customers actually use."
+tags: ["wordpress", "web-development", "freelancing"]
+image: "/assets/blog/php-8-2-ends-december-31-wordpress-check.jpg"
+---
+
+**PHP 8.2 stops getting security fixes on December 31, 2026 — that is the date on the PHP project's own supported versions table, checked today.** If your school or small business WordPress site still runs on PHP 8.2, nothing breaks on January 1. What changes is quieter and worse: the next security hole found in PHP gets fixed for everyone else, and stays open on your site.
+
+This is a Wednesday business-tips post, so here is the practical version. WordPress.org already recommends **PHP 8.3 or greater** for running WordPress. If you are on 8.2, you are below the recommendation today and unsupported in just over a week. The good news: checking takes two minutes, and switching usually takes twenty. Here is exactly how I do it on client sites, in the right order, so the fix does not become the outage.
+
+## What the PHP project actually says
+
+PHP is the language WordPress runs on, and every PHP branch gets a fixed life. The PHP project's supported versions page explains the pattern: **two years of active support** with bug and security fixes, then **two more years of critical security fixes only**, then end of life. Once those four years are done, the branch "is no longer supported," and the page warns that users "should upgrade as soon as possible, as they may be exposed to unpatched security vulnerabilities."
+
+For PHP 8.2, the dates are clear. It was released on **December 8, 2022**. Active support ended on **December 31, 2024**. Security support ends on **December 31, 2026**. That makes 8.2 the oldest branch still getting fixes, and its clock runs out with the year.
+
+The branches above it buy you real time. **PHP 8.3** gets security fixes until **December 31, 2027**. **PHP 8.4** until **December 31, 2028**. **PHP 8.5** until **December 31, 2029**, and **PHP 8.6**, released in November 2026, until **December 31, 2030**. WordPress.org's requirements page, also checked today, recommends **PHP 8.3 or greater**, with MariaDB 10.11 or MySQL 8.4 and HTTPS. It also says plainly that older end-of-life versions "may expose your site to security vulnerabilities" and that upgrading is strongly recommended.
+
+## Why it matters: nothing switches off, and that is the trap
+
+Here is what most site owners get wrong about end of life. They imagine a deadline where the site stops working, so when January 1 arrives and the homepage still loads, they assume it was never a problem. End of life is not a switch-off. It is the end of repairs. Your site keeps running exactly as before, on code nobody patches anymore.
+
+That matters because attackers do not need your site to be famous. Automated scanners sweep the web looking for known holes, and a school or small business site with a contact form, a login page and parent or customer details is worth exactly the same to a bot as any other site. The risk is not that something happens on January 1. The risk is that a hole announced in February, March or June gets fixed in PHP 8.3 and newer, published for the whole world to read, and left open on every 8.2 site that never moved.
+
+The second mistake is jumping straight to the newest version to "be safe." The newest is not always the right target. A plugin or theme that has not been updated in a year may not be ready for PHP 8.6, and finding that out on your live homepage during enrolment season or a holiday sale is the expensive way to learn. Pick a version with years of support left that your plugins and theme already handle. For most WordPress sites right now, that means **PHP 8.4**: supported until the end of **2028**, mature, and well past WordPress.org's 8.3 recommendation. PHP 8.3 is the fallback if something you rely on is not ready for 8.4, but it only buys you until the end of 2027, so you would be doing this again within a year.
+
+## In my practice
+
+I build and maintain WordPress sites for schools and small businesses in Bangkok, and PHP version is one of the one-line notes I keep for every site, next to the theme name and the three plugins that matter most. The reason is simple: parents and customers here mostly arrive on phones, from Google or a Facebook link, and they judge the school or the business by whether that one page loads and the contact button works. A site taken down by an unpatched hole, or broken by a rushed PHP switch, fails that test in the worst week possible.
+
+My timing rule comes from that reality. I never switch PHP during the school day or during a client's busy hours. I check the version first, back up, update everything that can be updated, then make the switch in the evening and test on my phone before my laptop. The pages I test are always the same: homepage, contact page with a real test form submission, the admissions or services page, one gallery page, and the page visitors actually land on. If those five work on a phone, the site works.
+
+One more habit worth stealing: I write the new PHP version and the date I switched it into that one-line site note. Next December, when another branch reaches end of life, I do not have to guess which sites need attention. The note tells me in ten seconds.
+
+## Steal this: the 20-minute PHP check
+
+1. **Find your PHP version.** In WordPress, go to **Tools → Site Health → Info → Server**. The PHP version is listed there. On 8.3 or higher, you are inside WordPress.org's recommendation, so note the date your branch ends and stop here. On **8.2 or lower**, keep going. No dashboard access? Ask your host one question: "What PHP version is my site running, and can I switch to 8.4?"
+2. **Back up files and database, then look at the backup.** Check the date, the file size and that a download link works. A PHP switch is reversible, but only if you can restore. An untested backup is a hope, not a backup.
+3. **Update plugins and theme before you switch.** In **Dashboard → Updates**, update everything, one group at a time, and check the site after each. Look at each plugin's "Tested up to" version and last update date. Anything untouched for over a year is your most likely breakage, so replace or remove it now, while you are still on the old PHP.
+4. **Switch PHP on staging first, or at a quiet hour.** Most decent hosts offer one-click staging and a PHP version selector in the hosting panel. Switch the staging copy to **PHP 8.4**, click through the site, then switch the live site. No staging? Switch live in the evening, with the backup open in another tab and the version selector ready to switch back.
+5. **Test the five pages that matter, on your phone.** Homepage, contact page, one form submitted for real, one gallery page, and your most visited landing page. Then open **Tools → Site Health** again and confirm it now shows the new PHP version. Write the version and date in your site note.
+
+If something breaks after the switch, do not panic and do not start editing code. Switch back to the old PHP version in the hosting panel, confirm the site recovers, then find the plugin or theme that caused it. That is the whole point of doing this before December 31 instead of after: you still have time to fix the one old plugin properly.
+
+## The honest caveat
+
+Be straight about what these sources are. The PHP supported versions table is the PHP project's own calendar, and the WordPress requirements page is WordPress.org's own recommendation. The dates and the 8.3 recommendation are as solid as sources get. What neither page can tell you is whether your specific plugins and theme are ready for PHP 8.4, because that depends on code only your site has. That is why the checklist tests instead of assuming. One more limit: some hosts patch older PHP themselves or move sites automatically, so your host's answer in step one may already have solved this. Ask before you worry.
+
+Is your site on PHP 8.2 or lower — and do you know which plugin you would replace first if the switch broke something?
+
+---
+
+*Title image: original clay artwork created for this blog.*
+
+## Sources
+
+- The PHP Project, "Supported Versions," checked December 23, 2026 — two years of active support plus two years of security fixes per branch; PHP 8.2 released December 8, 2022, security support until December 31, 2026; 8.3 until December 31, 2027, 8.4 until December 31, 2028, 8.5 until December 31, 2029, 8.6 until December 31, 2030. [php.net/supported-versions.php](https://www.php.net/supported-versions.php)
+- WordPress.org, "Requirements," checked December 23, 2026 — PHP 8.3 or greater recommended; older end-of-life versions may expose a site to security vulnerabilities. [wordpress.org/about/requirements/](https://wordpress.org/about/requirements/)
