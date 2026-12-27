@@ -1,0 +1,71 @@
+---
+title: "4,062 GitHub Stars for Thonny, the Python Editor That Shows Beginners Every Step"
+publishedAt: "2026-12-27"
+summary: "Thonny is a free, open-source Python editor built for beginners, with 4,062 GitHub stars when I checked its repository today. It bundles Python, shows variables live, and lets students step through code one expression at a time. Here is why that matters more than a powerful editor in a first Python class, and how to use it in one lesson."
+tags: ["computer-science", "teaching", "robotics"]
+image: "/assets/blog/thonny-python-ide-beginners-teachers.jpg"
+---
+
+**Thonny has 4,062 stars on GitHub, and its whole job is to make Python visible.** This free Python editor shows beginners every variable and every step, instead of hiding the program behind a professional workspace. For a first Python class, that is the feature that matters.
+
+Most students do not struggle with typing code. They struggle with imagining what the computer is doing while the code runs. Thonny was built for exactly that gap.
+
+## What the repository actually says
+
+I checked the real repository today, December 27, 2026. The project is **thonny/thonny** on GitHub, described in one line as a "Python IDE for beginners." It had **4,062 stars** and **1,280 forks**, and it was updated as recently as **December 26, 2026**, so this is a living project, not an abandoned classroom tool.
+
+The README calls Thonny a Python IDE "meant for learning programming" and points users to thonny.org. The licence file is the **MIT licence**, which means schools can use it freely. There is no paid edition to upsell you later.
+
+Thonny runs on **Windows, macOS and Linux**. The Windows and macOS installers include their own Python interpreter, so a student does not need a separate Python install before the first program can run. Anyone who has lost the first 20 minutes of a lesson to setup screens will understand why that matters.
+
+## The features are teaching features
+
+The feature list reads like a lesson plan. Press **Ctrl+F5** and Thonny runs the program step by step, without asking a beginner to set breakpoints first. **F6** takes a big step. **F7** takes a small step, and small steps show how Python evaluates an expression piece by piece, replacing parts of the expression with their values as it goes.
+
+Open **View, then Variables**, and every name and value stays visible while the script runs. When a student says "my score variable is wrong," you no longer have to guess. You can both watch the value change, line by line, and find the exact step where it went wrong.
+
+Stepping into a function opens a separate window with that function's own local variables. That turns scope, one of the most abstract ideas in early Python, into something a student can literally see. Local variables live in one window. Global variables live outside it.
+
+Thonny also highlights common syntax mistakes, such as unclosed quotes and parentheses, and its Assistant view explains errors in simpler terms. A visual package manager under **Tools, then Manage packages** lets students install libraries from PyPI without touching a terminal.
+
+And for robotics teachers, Thonny supports **MicroPython and CircuitPython** boards, including the Raspberry Pi Pico, ESP32 and BBC micro:bit. The same calm editor can take a student from a first print statement to code running on a real board.
+
+## Why a smaller editor wins at the start
+
+Here is what most people get wrong. They choose the editor they use as adults, then wonder why beginners feel lost. A professional editor is built for speed. It assumes you already know what a terminal is, what a folder path means, and why nothing happens when you press run.
+
+A beginner knows none of that. Every extra panel is one more thing to ignore, and every setup error looks like a coding error. The student concludes "I am bad at Python" when the real problem was the tool.
+
+Thonny removes that noise. One window. An editor, a Shell for quick commands, and a Variables pane when you want it. The program's behaviour is in plain view, so the lesson stays about Python, not about the software around Python.
+
+## In my classroom
+
+In my ICT and Computer Science classes here in Bangkok, the hardest jump is not from blocks to text. It is the moment a variable stops being a box in a diagram and becomes a value that changes while nobody is watching. Students write a loop, run it, get one final number, and have no idea what happened in between.
+
+That is the moment I want a step-through view on the projector. Run the same loop slowly. Watch the counter change. Watch the total grow. Ask the class to predict the next value before pressing the key again. Prediction plus a visible answer is where the understanding lands.
+
+The MicroPython side matters to me too, because my students meet Python again in robotics. Using one editor for classroom Python and board Python means one set of habits to teach, not two.
+
+## Steal this: one Thonny lesson
+
+You can try this in a single period:
+
+1. **Install once, before class.** Put Thonny on the lab machines yourself, so no lesson time goes to setup. Python is already included on Windows and macOS.
+2. **Start with a tiny program.** Five lines is enough. A score, a loop, and a print at the end.
+3. **Predict before running.** Ask students to write down the final value first. No predictions, no pressing run.
+4. **Step through with Ctrl+F5.** Use **F7** for small steps and keep the **Variables** pane open. Pause at each change and ask, "What just changed, and why?"
+5. **Break it on purpose.** Remove a closing quote. Let Thonny highlight it and let the Assistant explain it. Reading errors calmly is a skill worth teaching early.
+6. **End on hardware if you have it.** Run the same idea on a micro:bit or Pico through MicroPython, so students see their Python leave the screen.
+
+## The honest caveat
+
+Thonny is a Python editor, and only a Python editor. It will not grow into the tool your older students use for web development or larger projects, and its debugger is built for simple, single-threaded programs. That is fine. Teach the concept here, then graduate students to a bigger editor when the concepts are solid. Just do not start them there.
+
+## Your turn
+
+What do your beginners use for their first Python program, and how much of that first lesson is lost to setup instead of code? Tell me in the comments. I read every reply.
+
+## Sources
+
+- Thonny repository on GitHub, checked December 27, 2026: https://github.com/thonny/thonny
+- Thonny official website, linked from the repository README: https://thonny.org
